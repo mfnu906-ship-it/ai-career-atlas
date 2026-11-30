@@ -96,7 +96,7 @@ I will only include information that is appropriate for employers to see. I chec
 
 ### Measurement
 
-One thing I would like to measure is how easily visitors can find my projects. I could use Google Analytics to measure page views and see which project sections receive the most attention. I would use this information to understand whether the website is easy to navigate.
+I plan to use Google Analytics to see how many people visit my portfolio and which project pages they look at the most. This will help me understand what visitors are interested in and if they can easily find my projects. I have not set it up yet, but I would like to use it in the future.
 
 ## 6. Peer Feedback and Revisions
 
