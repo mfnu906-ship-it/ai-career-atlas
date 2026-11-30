@@ -88,7 +88,7 @@ For my AI Career Atlas portfolio, I could ask AI to review the wording and organ
 
 ### Accessibility and Device Testing
 
-I will test the website using only a keyboard to make sure visitors can move between sections and links. I will also check the website on my phone to make sure the text, images, and navigation fit the screen.
+I tested my portfolio using only my keyboard. I used the Tab and Enter keys to move through the navigation links and buttons, and I was able to use them without any problems. I will also check the website on my phone to make sure the text, images, and navigation fit the screen.
 
 ### Privacy
 
@@ -104,7 +104,7 @@ I asked my classmate Ghazia Javed to review my project story and explain what sh
 
 She suggested testing the project on a phone, checking whether the description identifies at least two of my contributions, and opening the repository to confirm that the documentation supports the description. She also noticed that my plan called the project Handshake even though the linked repository was for CAMPUS LOOP. She recommended correcting the project name and description, updating the React example, and adding a direct link to my individual contribution document.
 
-I revised this plan by changing the project to CAMPUS LOOP, describing my actual Member 1 contributions, updating the React example, and adding a direct link to my contribution document. I also replied to clarify that CAMPUS LOOP is my IS117 group project. I still need to ask my classmate to review the updated plan.
+I revised this plan by changing the project to CAMPUS LOOP, describing my actual Member 1 contributions, updating the React example, and adding a direct link to my contribution document. I also replied to clarify that CAMPUS LOOP is my IS117 group project. Ghazia reviewed the updated plan and confirmed that the revisions addressed her original feedback. The final mobile usability check can be completed during implementation.
 
 ## 7. Project and Career Links
 
