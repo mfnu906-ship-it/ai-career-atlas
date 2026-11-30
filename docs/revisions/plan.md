@@ -72,11 +72,7 @@ As a visitor, I want to move around the portfolio easily so I can find the infor
 
 ## 4. React Concepts and My Website
 
-One important idea from the React documentary is components. A component is a reusable part of a website.
-
-For example, in my portfolio, I could create one project card design and reuse it for the PUREFORM T-shirt project and the CAMPUS LOOP group project. This would keep the website consistent and save time.
-
-Another idea is state, which means information that can change when a user interacts with a website. For example, I could use a menu that opens and closes when someone clicks on it. The menu's open or closed condition would be its state.
+One thing I learned about React is how components can make building a website easier. Components allow developers to break a website into smaller parts instead of putting everything together in one place. For example, I could use the same project card design for my PUREFORM and CAMPUS LOOP projects. This would keep my portfolio organized and make it easier to update. I think this is useful because it saves time and helps keep the website design consistent.
 
 ## 5. AI Review, Testing, Privacy, and Measurement
 
