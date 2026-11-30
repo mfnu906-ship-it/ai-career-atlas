@@ -97,5 +97,5 @@ Based on their feedback, I will revise any parts that are confusing or missing i
 - PUREFORM T-shirt Project: https://github.com/mfnu906-ship-it/is117-brand-studio
 - Handshake Group Project: https://github.com/mfnu906-ship-it/is117-group-business
 - AI Career Atlas: https://github.com/mfnu906-ship-it/ai-career-atlas
-- LinkedIn Profile: Add my LinkedIn link.
+- LinkedIn Profile: [Muniba Sarwar](https://www.linkedin.com/in/muniba-sarwar-3058773ab/)
 - Resume: Add my resume link.
