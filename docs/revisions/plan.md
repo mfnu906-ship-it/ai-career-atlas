@@ -98,4 +98,4 @@ Based on their feedback, I will revise any parts that are confusing or missing i
 - Handshake Group Project: https://github.com/mfnu906-ship-it/is117-group-business
 - AI Career Atlas: https://github.com/mfnu906-ship-it/ai-career-atlas
 - LinkedIn Profile: [Muniba Sarwar](https://www.linkedin.com/in/muniba-sarwar-3058773ab/)
-- Resume: Add my resume link.
+- Resume: [View my resume (PDF)](https://github.com/mfnu906-ship-it/ai-career-atlas/blob/main/Resume%2B.pdf)
