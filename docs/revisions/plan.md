@@ -92,7 +92,7 @@ I tested my portfolio using only my keyboard. I used the Tab and Enter keys to m
 
 ### Privacy
 
-I will only include information that is appropriate for employers to see. I will not publish passwords, private contact details, or private class documents.
+I will only include information that is appropriate for employers to see. I checked the public AI Career Atlas README, homepage, and Portfolio Plan for obvious exposed passwords, API keys, email addresses, and phone numbers, and did not find any in those pages. My resume PDF is publicly accessible on GitHub, so I will make sure it only contains contact information I am comfortable sharing with employers. I will not publish passwords, private contact details, or private class documents.
 
 ### Measurement
 
