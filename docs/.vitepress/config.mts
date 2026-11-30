@@ -10,6 +10,7 @@ export default defineConfig({
       { text: 'Explore roles', link: '/roles/' },
       { text: 'Research notes', link: '/research/' },
       { text: 'Revision plan', link: '/revisions/' },
+      { text: 'Portfolio Plan', link: '/revisions/plan' },
       { text: 'GitHub', link: 'https://github.com/mfnu906-ship-it/ai-career-atlas' },
     ],
     socialLinks: [{ icon: 'github', link: 'https://github.com/mfnu906-ship-it/ai-career-atlas' }],
