@@ -80,11 +80,21 @@ Another idea is state, which means information that can change when a user inter
 
 ## 5. AI Review, Testing, Privacy, and Measurement
 
-I plan to use AI to review my research and help improve my portfolio ideas one step at a time. First, I will review the layout, project descriptions, and user stories. I will read the suggestions and make my own changes before asking AI to help with code. I will also check the code instead of assuming every suggestion is correct.
+### Using AI to Review My Portfolio
 
-For accessibility, I will test the website using only a keyboard to make sure visitors can move between sections and links. I will also check the website on my phone to make sure the text, images, and navigation fit the screen.
+I will use AI as a helper to review my portfolio one decision at a time instead of asking it to change everything at once. For example, I can first ask it to review whether the project descriptions are clear for a hiring manager. After reviewing that feedback, I can separately ask it to check whether my user stories and acceptance checks are specific enough.
 
-For privacy, I will only include information that is appropriate for employers to see. I will not publish passwords, private contact details, or private class documents.
+For my AI Career Atlas portfolio, I could ask AI to review the wording and organization of a project card, then decide which suggestions are useful and make the changes myself. I will not accept suggestions automatically. I will compare them with my actual project work and check any code changes before using them. I will avoid sharing private information or passwords with AI.
+
+### Accessibility and Device Testing
+
+I will test the website using only a keyboard to make sure visitors can move between sections and links. I will also check the website on my phone to make sure the text, images, and navigation fit the screen.
+
+### Privacy
+
+I will only include information that is appropriate for employers to see. I will not publish passwords, private contact details, or private class documents.
+
+### Measurement
 
 One thing I would like to measure is how easily visitors can find my projects. I could use Google Analytics to measure page views and see which project sections receive the most attention. I would use this information to understand whether the website is easy to navigate.
 
