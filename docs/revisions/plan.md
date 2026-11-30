@@ -1,4 +1,3 @@
-
 # Portfolio Plan
 
 ## 1. Target Role, Reader, and Goal
@@ -43,13 +42,17 @@ As a hiring manager, I want to see the T-shirt brand project so I can understand
 
 Repository: [PUREFORM T-shirt Project](https://github.com/mfnu906-ship-it/is117-brand-studio)
 
-### User Story 3: Handshake Group Project
+### User Story 3: CAMPUS LOOP Group Project
 
-As a hiring manager, I want to understand the student's role in the Handshake Career Fair Enhancement project so I can see their teamwork and project planning skills.
+As a hiring manager, I want to understand the student's role in the CAMPUS LOOP backpack brand project so I can evaluate their research, teamwork, and business analysis skills.
 
-**Check:** Include a description of the problem, proposed solution, and my responsibilities. Make sure the project documentation and repository link open correctly.
+**Check:** Open the project description and individual contribution document. Confirm that the description explains at least two of my contributions, including researching JanSport and Herschel and comparing competitors with recommendations for the product page. Make sure the repository and contribution document links work on a phone.
 
-Repository: [Handshake Group Project](https://github.com/mfnu906-ship-it/is117-group-business)
+Repository: [CAMPUS LOOP Group Project](https://github.com/mfnu906-ship-it/is117-group-business)
+
+Individual contribution: [Muniba's Member 1 Contribution](https://github.com/mfnu906-ship-it/is117-group-business/blob/main/muniba-member-1-contribution.md)
+
+Published project: [CAMPUS LOOP Website](https://mfnu906-ship-it.github.io/is117-group-business/)
 
 ### User Story 4: GitHub and LinkedIn
 
@@ -59,7 +62,7 @@ As a recruiter, I want to access the student's GitHub and LinkedIn profiles so I
 
 GitHub: [My GitHub Profile](https://github.com/mfnu906-ship-it)
 
-LinkedIn: Add my LinkedIn profile link.
+LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/muniba-sarwar-3058773ab/)
 
 ### User Story 5: Portfolio Navigation
 
@@ -71,7 +74,7 @@ As a visitor, I want to move around the portfolio easily so I can find the infor
 
 One important idea from the React documentary is components. A component is a reusable part of a website.
 
-For example, in my portfolio, I could create one project card design and reuse it for the PUREFORM project and the Handshake group project. This would keep the website consistent and save time.
+For example, in my portfolio, I could create one project card design and reuse it for the PUREFORM T-shirt project and the CAMPUS LOOP group project. This would keep the website consistent and save time.
 
 Another idea is state, which means information that can change when a user interacts with a website. For example, I could use a menu that opens and closes when someone clicks on it. The menu's open or closed condition would be its state.
 
@@ -87,15 +90,19 @@ One thing I would like to measure is how easily visitors can find my projects. I
 
 ## 6. Peer Feedback and Revisions
 
-I will ask a classmate to review one of my project stories and explain whether they understand what I built and how I plan to test it. I will also ask them to try following the project link.
+I asked my classmate Ghazia Javed to review my project story and explain what she understood and how she would test it. She understood that the purpose of the group project story was to help a hiring manager learn about my individual responsibilities and evaluate my teamwork and research skills.
 
-Based on their feedback, I will revise any parts that are confusing or missing important details. I will update my existing documentation website so the plan and feedback are available in one place.
+She suggested testing the project on a phone, checking whether the description identifies at least two of my contributions, and opening the repository to confirm that the documentation supports the description. She also noticed that my plan called the project Handshake even though the linked repository was for CAMPUS LOOP. She recommended correcting the project name and description, updating the React example, and adding a direct link to my individual contribution document.
+
+I revised this plan by changing the project to CAMPUS LOOP, describing my actual Member 1 contributions, updating the React example, and adding a direct link to my contribution document. I also replied to clarify that CAMPUS LOOP is my IS117 group project. I still need to ask my classmate to review the updated plan.
 
 ## 7. Project and Career Links
 
 - GitHub Profile: https://github.com/mfnu906-ship-it
 - PUREFORM T-shirt Project: https://github.com/mfnu906-ship-it/is117-brand-studio
-- Handshake Group Project: https://github.com/mfnu906-ship-it/is117-group-business
+- CAMPUS LOOP Group Project: https://github.com/mfnu906-ship-it/is117-group-business
+- CAMPUS LOOP Individual Contribution: https://github.com/mfnu906-ship-it/is117-group-business/blob/main/muniba-member-1-contribution.md
+- CAMPUS LOOP Published Website: https://mfnu906-ship-it.github.io/is117-group-business/
 - AI Career Atlas: https://github.com/mfnu906-ship-it/ai-career-atlas
-- LinkedIn Profile: [Muniba Sarwar](https://www.linkedin.com/in/muniba-sarwar-3058773ab/)
-- Resume: [View my resume (PDF)](https://github.com/mfnu906-ship-it/ai-career-atlas/blob/main/Resume%2B.pdf)
+- LinkedIn Profile: https://www.linkedin.com/in/muniba-sarwar-3058773ab/
+- Resume: https://github.com/mfnu906-ship-it/ai-career-atlas/blob/main/Resume%2B.pdf
