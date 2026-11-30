@@ -88,7 +88,7 @@ For my AI Career Atlas portfolio, I could ask AI to review the wording and organ
 
 ### Accessibility and Device Testing
 
-I tested my portfolio using only my keyboard. I used the Tab and Enter keys to move through the navigation links and buttons, and I was able to use them without any problems. I will also check the website on my phone to make sure the text, images, and navigation fit the screen.
+I tested my portfolio using only my keyboard. I used the Tab and Enter keys to move through the navigation links and buttons, and I was able to use them without any problems. I also opened the portfolio on my phone and checked that the text, images, and navigation fit the screen.
 
 ### Privacy
 
