@@ -6,6 +6,12 @@ A living field guide to emerging careers in the growing AI industry: what roles 
 
 **Website:** https://mfnu906-ship-it.github.io/ai-career-atlas/
 
+## IS117 Portfolio Plan
+
+**Portfolio Plan:** https://mfnu906-ship-it.github.io/ai-career-atlas/revisions/plan
+
+The plan documents my target roles, portfolio design decisions, user stories, testing approach, and peer feedback revisions.
+
 ## Explore the guide
 
 - [Emerging role map](docs/roles/index.md)
