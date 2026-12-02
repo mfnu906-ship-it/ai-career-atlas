@@ -49,3 +49,5 @@ Two portfolio layouts are published from the `docs/public/` folder:
 Both layouts include the PUREFORM individual project, the CAMPUS LOOP group project and Member 1 contribution record, profile links, and a résumé placeholder. The résumé PDF must be uploaded and linked before peer testing. The two layouts are drafts for the class comparison; record real classmate test results and the final choice in the Review 3 project record.
 
 **Repository setup:** VitePress source lives in `docs/`; static portfolio pages live in `docs/public/build-a/` and `docs/public/build-b/`. The existing GitHub Actions Pages workflow publishes the site when changes are pushed to `main`. See [GitHub Pages settings](https://github.com/mfnu906-ship-it/ai-career-atlas/settings/pages) and [deployment runs](https://github.com/mfnu906-ship-it/ai-career-atlas/actions).
+
+Portfolio Build A/B pages added on December 2, 2026. Deployment and live-page checks are pending the next successful GitHub Pages workflow run.
