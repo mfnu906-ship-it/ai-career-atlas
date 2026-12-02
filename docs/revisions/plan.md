@@ -62,7 +62,7 @@ As a recruiter, I want to access the student's GitHub and LinkedIn profiles so I
 
 GitHub: [My GitHub Profile](https://github.com/mfnu906-ship-it)
 
-LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/muniba-sarwar-3058773ab/)
+LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/muniba-sarwar-3058773ab4/)
 
 ### User Story 5: Portfolio Navigation
 
