@@ -41,13 +41,39 @@ This project compares recurring work patterns across changing AI titles. Role de
 
 ## IS117 Review 3 — Portfolio Build A/B
 
-Two portfolio layouts are published from the `docs/public/` folder:
+I created and published two portfolio layouts on GitHub Pages to compare their design and usability.
 
-- [Build A — Professional layout](https://mfnu906-ship-it.github.io/ai-career-atlas/build-a/)
-- [Build B — Modern layout](https://mfnu906-ship-it.github.io/ai-career-atlas/build-b/)
+### Published Layouts
 
-Both layouts include the PUREFORM individual project, the CAMPUS LOOP group project and Member 1 contribution record, profile links, and a résumé placeholder. The résumé PDF must be uploaded and linked before peer testing. The two layouts are drafts for the class comparison; record real classmate test results and the final choice in the Review 3 project record.
+- [Build A — Professional](https://mfnu906-ship-it.github.io/ai-career-atlas/build-a/)
+- [Build B — Modern](https://mfnu906-ship-it.github.io/ai-career-atlas/build-b/)
 
-**Repository setup:** VitePress source lives in `docs/`; static portfolio pages live in `docs/public/build-a/` and `docs/public/build-b/`. The existing GitHub Actions Pages workflow publishes the site when changes are pushed to `main`. See [GitHub Pages settings](https://github.com/mfnu906-ship-it/ai-career-atlas/settings/pages) and [deployment runs](https://github.com/mfnu906-ship-it/ai-career-atlas/actions).
+I selected **Build B — Modern** as my final design because I prefer its modern appearance, organized project sections, and easy-to-find navigation.
 
-Portfolio Build A/B pages added on December 2, 2026. Deployment and live-page checks are pending the next successful GitHub Pages workflow run.
+### Projects and Portfolio Content
+
+Both layouts include:
+
+- PUREFORM — my individual T-shirt Brand Studio project.
+- CAMPUS LOOP — my group backpack business research project, including my individual contribution.
+- My résumé PDF.
+- My LinkedIn and GitHub profiles.
+- Links to my project repositories and portfolio source code.
+
+### Testing and Peer Feedback
+
+I tested both layouts on my phone and checked the résumé and Portfolio Source Code links.
+
+My classmate reviewed both versions, checked the projects and individual contribution, and tested the résumé, professional profiles, and repository links. She also suggested adding a direct Portfolio Source Code link to both layouts. I made this change, and she confirmed that the links worked.
+
+My classmate recommended Build B because it looked more modern, organized, and visually engaging. I agreed with this feedback and selected Build B.
+
+### AI Assistance
+
+I used AI to help with drafting, organizing content, and implementing parts of the portfolio layout. I reviewed the suggestions, checked the website links, tested the pages, and made the final design decision myself.
+
+### Repository and Testing Record
+
+- [Portfolio Repository](https://github.com/mfnu906-ship-it/ai-career-atlas)
+- [Review 3 Testing and Peer Feedback — Issue #6](https://github.com/mfnu906-ship-it/ai-career-atlas/issues/6)
+- [Portfolio Plan and Build Record](https://mfnu906-ship-it.github.io/ai-career-atlas/revisions/plan)
