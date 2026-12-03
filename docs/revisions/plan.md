@@ -112,3 +112,36 @@ I revised this plan by changing the project to CAMPUS LOOP, describing my actual
 - AI Career Atlas: https://github.com/mfnu906-ship-it/ai-career-atlas
 - LinkedIn Profile: https://www.linkedin.com/in/muniba-sarwar-3058773ab/
 - Resume: https://github.com/mfnu906-ship-it/ai-career-atlas/blob/main/Resume%2B.pdf
+  ## 8. Review 3 — Portfolio Build and Testing
+
+### Portfolio Layouts
+
+I created two portfolio layouts using GitHub Pages.
+
+- Build A — Professional: https://mfnu906-ship-it.github.io/ai-career-atlas/build-a/
+- Build B — Modern: https://mfnu906-ship-it.github.io/ai-career-atlas/build-b/
+
+Both layouts include my PUREFORM individual project, CAMPUS LOOP group project, my individual contribution, résumé, LinkedIn, GitHub profile, and project repository links.
+
+### What I Built
+
+I worked on creating two portfolio designs to show my academic projects, skills, and professional information. I organized the project sections, added links, included my résumé, and worked on the website layout.
+
+### AI Assistance
+
+I used AI to help with writing, organizing the portfolio content, and building parts of the website. I reviewed the content, tested the links, and made the final design decision myself.
+
+### Testing and Peer Feedback
+
+I tested both portfolio layouts on my phone. Both displayed properly. I also tested the résumé PDF and Portfolio Source Code links in both versions.
+
+My classmate reviewed both layouts and checked the projects, my individual contribution, résumé, professional profiles, and repository links. She suggested adding a direct Portfolio Source Code link to both layouts. I made this change, and she checked again and confirmed that the links worked.
+
+### Final Design Choice
+
+I selected Build B — Modern because I liked its modern appearance, organized project sections, and easy-to-find navigation. My classmate also recommended Build B and agreed that it was more visually engaging and professional.
+
+### Repository and Testing Record
+
+- Portfolio repository: https://github.com/mfnu906-ship-it/ai-career-atlas
+- Testing and peer feedback: https://github.com/mfnu906-ship-it/ai-career-atlas/issues/6
